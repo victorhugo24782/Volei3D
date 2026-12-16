@@ -1,1 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vôlei Arcade JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Vôlei Arcade</h1>
+            <div class="controls-bar">
+                <button id="btn-mode">Modo: 1 Jogador (vs IA)</button>
+                <button id="btn-reset">Reiniciar Partida</button>
+            </div>
+        </header>
 
+        <div class="scoreboard">
+            <div class="team team-left">
+                <span class="team-name">Azul</span>
+                <span id="score-left" class="score">0</span>
+            </div>
+            <div class="match-info">
+                <span id="status-text">Primeiro a 15 pontos!</span>
+            </div>
+            <div class="team team-right">
+                <span id="score-right" class="score">0</span>
+                <span class="team-name" id="right-name">CPU</span>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="900" height="450"></canvas>
+
+        <div class="instructions">
+            <div class="player-keys">
+                <strong>Jogador 1 (Azul):</strong> <kbd>W</kbd> Pular | <kbd>A</kbd> <kbd>D</kbd> Mover
+            </div>
+            <div class="player-keys" id="p2-keys">
+                <strong>Jogador 2 (Vermelho):</strong> Automático (IA)
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
